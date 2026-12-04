@@ -12,10 +12,10 @@
       site whose whole job is being sent to people, that is backwards.
     -->
 
-    <title>Naman Jain — Full-stack &amp; GenAI Engineer</title>
+    <title>Naman Jain — Freelance Full-Stack &amp; GenAI Engineer</title>
     <meta
       name="description"
-      content="Full-stack and GenAI engineer. I build LLM systems that ship with evaluations, not vibes — React, Node, Python, and open source merged into Apache."
+      content="Freelance full-stack and GenAI engineer, available for work. Apps for 10+ clients in React, Node and Python. Open source merged into Apache."
     />
     <meta name="author" content="Naman Jain" />
     <link rel="canonical" href="https://naman-potfolio.vercel.app/" />
@@ -32,10 +32,10 @@
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Naman Jain" />
     <meta property="og:url" content="https://naman-potfolio.vercel.app/" />
-    <meta property="og:title" content="Naman Jain — Full-stack &amp; GenAI Engineer" />
+    <meta property="og:title" content="Naman Jain — Freelance Full-Stack &amp; GenAI Engineer" />
     <meta
       property="og:description"
-      content="I build LLM systems that ship with evaluations, not vibes. React, Node, Python — and open-source contributions to Apache DataFusion, Airflow and Kolibri."
+      content="Freelance full-stack and GenAI engineer, available for work. React, Node, Python — production apps for 10+ clients, and open source merged into Apache."
     />
     <meta property="og:image" content="https://naman-potfolio.vercel.app/og.png" />
     <meta property="og:image:width" content="1200" />
@@ -47,7 +47,7 @@
     <meta property="og:locale" content="en_US" />
 
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Naman Jain — Full-stack &amp; GenAI Engineer" />
+    <meta name="twitter:title" content="Naman Jain — Freelance Full-Stack &amp; GenAI Engineer" />
     <meta
       name="twitter:description"
       content="I build LLM systems that ship with evaluations, not vibes. React, Node, Python — and open-source contributions to Apache."
@@ -67,8 +67,28 @@
         "name": "Naman Jain",
         "url": "https://naman-potfolio.vercel.app/",
         "image": "https://naman-potfolio.vercel.app/og.png",
-        "jobTitle": "Full-stack & GenAI Engineer",
-        "description": "Full-stack and GenAI engineer building LLM systems that ship with evaluations, with open-source contributions to Apache DataFusion, Apache Airflow and Kolibri.",
+        "jobTitle": "Freelance Full-Stack & GenAI Engineer",
+        "description": "Freelance full-stack and GenAI engineer. Production web applications for 10+ clients in React, Node and Python, with open-source contributions merged into Apache DataFusion, Apache Airflow and Kolibri.",
+        "nationality": "Indian",
+        "workLocation": { "@type": "Place", "name": "India (remote)" },
+        "makesOffer": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Freelance full-stack web development",
+              "description": "React and Node applications built and owned end to end, from requirements through to keeping them running."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "GenAI and LLM engineering",
+              "description": "LLM features with the evaluation harness that proves they work: grounding checks, retrieval and measured accuracy."
+            }
+          }
+        ],
         "email": "mailto:namanjainpy@gmail.com",
         "affiliation": {
           "@type": "CollegeOrUniversity",
@@ -96,6 +116,49 @@
   </head>
   <body>
     <div id="root"></div>
+
+    <!--
+      Everything above the fold is drawn by React, so the HTML a crawler is
+      handed is an empty div. Google does execute JavaScript, but it does it
+      on a second pass, later and less reliably than it reads markup — and
+      anything that does not run JS at all (many previews, some crawlers,
+      a reader with scripting off) gets nothing whatsoever.
+
+      This is the content that matters, in markup, for all of them. It is the
+      same claim the page makes, not a keyword list written for a robot.
+    -->
+    <noscript>
+      <h1>Naman Jain — Freelance Full-Stack &amp; GenAI Engineer</h1>
+      <p>
+        I build LLM systems that ship with evaluations, not vibes. Available
+        for freelance work: production web applications in React, Node and
+        Python, owned from requirements through to keeping them running.
+      </p>
+      <h2>What I do</h2>
+      <ul>
+        <li>Full-stack web applications — React, Next.js, Node, Express, FastAPI</li>
+        <li>GenAI and LLM features, with the evaluation harness that proves they work</li>
+        <li>Backends and REST APIs on PostgreSQL, MongoDB and Redis</li>
+      </ul>
+      <h2>Selected work</h2>
+      <ul>
+        <li>Boxoffice — ticketing that provably never oversells a seat</li>
+        <li>ArchForge — plain English into a verified system architecture</li>
+        <li>verbatim — meeting notes that cite their source or get dropped</li>
+      </ul>
+      <h2>Open source</h2>
+      <p>
+        Merged pull requests in Apache DataFusion, Apache Airflow, Kolibri,
+        RUXAILAB, Jaeger and AsyncAPI.
+      </p>
+      <h2>Contact</h2>
+      <p>
+        <a href="mailto:namanjainpy@gmail.com">namanjainpy@gmail.com</a> ·
+        <a href="https://github.com/namanjain24-sudo">GitHub</a> ·
+        <a href="https://www.linkedin.com/in/naman-jain-067601323/">LinkedIn</a>
+      </p>
+    </noscript>
+
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
