@@ -1,21 +1,21 @@
 import React, { useState, useEffect } from 'react';
 
 
+// Module scope, so the reference is stable and the effect below can list it
+// as a dependency honestly. Declared inside the component it was a new array
+// on every render, which is why the dependency array had to lie by omission.
+const greetings = [
+    "Greetings",
+    // "Hello",
+    // "Namaste",
+    // "Bonjour",
+    // "Hola",
+    // "Konnichiwa"
+];
+
 const Hero = ({ onOpenPanel }) => {
     const [time, setTime] = useState('');
     const [greeting, setGreeting] = useState('Greetings');
-    const [isLightMode, setIsLightMode] = useState(false);
-
-    const toggleLightMode = () => setIsLightMode(!isLightMode);
-
-    const greetings = [
-        "Greetings",
-        // "Hello",
-        // "Namaste",
-        // "Bonjour",
-        // "Hola",
-        // "Konnichiwa"
-    ];
 
     useEffect(() => {
         const updateTime = () => {
@@ -35,6 +35,11 @@ const Hero = ({ onOpenPanel }) => {
     }, []);
 
     useEffect(() => {
+        // Only one greeting is uncommented today, and a timer that reassigns
+        // the same string every 2.5 seconds for the life of the page is a
+        // wake-up for nothing. Uncomment any of the others and it starts.
+        if (greetings.length < 2) return;
+
         let currentIndex = 0;
         const interval = setInterval(() => {
             currentIndex = (currentIndex + 1) % greetings.length;
@@ -55,12 +60,6 @@ const Hero = ({ onOpenPanel }) => {
 
     return (
         <section id="home" className="relative w-full min-h-screen lg:h-screen flex flex-col items-center justify-start overflow-x-hidden bg-[#1a1a1d] text-stone-300 font-mono snap-start">
-            {/* Light Mode Overlay (Bulb Effect) */}
-            <div className={`fixed inset-0 pointer-events-none transition-opacity duration-700 z-[1] ${isLightMode ? 'opacity-100' : 'opacity-0'}`}>
-                <div className="absolute inset-0 bg-gradient-to-tr from-white/10 via-transparent to-white/5 mix-blend-overlay"></div>
-                <div className="absolute top-[-10%] right-[-10%] w-[500px] h-[500px] bg-white/20 blur-[150px] rounded-full"></div>
-            </div>
-
             {/* Grid Background Image */}
             <div
                 className="absolute inset-0 z-0 pointer-events-none opacity-80"

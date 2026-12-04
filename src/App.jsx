@@ -16,20 +16,33 @@ function App() {
   const [scrollToSection, setScrollToSection] = useState(null);
   
   const panelRef = useRef(null);
-  const sectionsRef = {
-    skills: useRef(null),
-    projects: useRef(null),
-    experience: useRef(null),
-    about: useRef(null),
-    contact: useRef(null)
-  };
+
+  // Five named refs rather than one object literal holding them. The refs
+  // themselves were always stable; the object around them was rebuilt on
+  // every render, which is both what the exhaustive-deps warning pointed at
+  // and why reading a section ref in the markup read as touching a ref
+  // during render.
+  const skillsRef = useRef(null);
+  const projectsRef = useRef(null);
+  const experienceRef = useRef(null);
+  const aboutRef = useRef(null);
+  const contactRef = useRef(null);
 
   // Unified Scroll Handler
   useEffect(() => {
     if (isPanelOpen && scrollToSection && panelRef.current) {
       // Use a slightly longer timeout to ensure Framer Motion has finished the mount
       const scrollTimer = setTimeout(() => {
-        const targetElement = sectionsRef[scrollToSection]?.current;
+        // Built here rather than in the component body: inside the effect
+        // the refs are populated and reading them is safe.
+        const sections = {
+          skills: skillsRef,
+          projects: projectsRef,
+          experience: experienceRef,
+          about: aboutRef,
+          contact: contactRef,
+        };
+        const targetElement = sections[scrollToSection]?.current;
         const panel = panelRef.current;
         
         if (targetElement && panel) {
@@ -135,11 +148,11 @@ function App() {
                 className="fixed top-0 bottom-0 left-0 z-20 w-[60%] md:w-1/2 bg-[#0a0a0a]/95 backdrop-blur-xl border-r border-white/10 overflow-y-auto shadow-2xl no-scrollbar"
               >
                 <div className="flex flex-col min-h-screen">
-                  <div ref={sectionsRef.skills}><Skills onClose={() => setIsPanelOpen(false)} /></div>
-                  <div ref={sectionsRef.projects}><Projects /></div>
-                  <div ref={sectionsRef.experience}><Experience /></div>
-                  <div ref={sectionsRef.about}><AboutMe /></div>
-                  <div ref={sectionsRef.contact}><Contact /></div>
+                  <div ref={skillsRef}><Skills onClose={() => setIsPanelOpen(false)} /></div>
+                  <div ref={projectsRef}><Projects /></div>
+                  <div ref={experienceRef}><Experience /></div>
+                  <div ref={aboutRef}><AboutMe /></div>
+                  <div ref={contactRef}><Contact /></div>
                 </div>
               </motion.div>
               <SocialSidebar />

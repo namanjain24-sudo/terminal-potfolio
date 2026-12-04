@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { motion } from 'framer-motion';
 import { ArrowUpRight, Github, Terminal, Folder, ExternalLink, Code } from 'lucide-react';
 
