@@ -2,9 +2,97 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="public/naman.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Naman's Portfolio</title>
+
+    <!--
+      This head was the Vite default: a charset, a viewport and the title
+      "Naman's Portfolio". Which meant Google had nothing to show but whatever
+      text it scraped off the page, and sharing the link anywhere — LinkedIn,
+      WhatsApp, Slack — produced a bare grey rectangle with a URL in it. For a
+      site whose whole job is being sent to people, that is backwards.
+    -->
+
+    <title>Naman Jain — Full-stack &amp; GenAI Engineer</title>
+    <meta
+      name="description"
+      content="Full-stack and GenAI engineer. I build LLM systems that ship with evaluations, not vibes — React, Node, Python, and open source merged into Apache."
+    />
+    <meta name="author" content="Naman Jain" />
+    <link rel="canonical" href="https://naman-potfolio.vercel.app/" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="theme-color" content="#0d1117" />
+
+    <!-- Served straight from public/ rather than bundled as a second hashed
+         copy of the same file. -->
+    <link rel="icon" type="image/png" href="/naman.png" />
+    <link rel="apple-touch-icon" href="/naman.png" />
+
+    <!-- The share card. og.svg at the repo root is its source; public/og.png
+         is what ships, because LinkedIn and WhatsApp will not render an SVG. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Naman Jain" />
+    <meta property="og:url" content="https://naman-potfolio.vercel.app/" />
+    <meta property="og:title" content="Naman Jain — Full-stack &amp; GenAI Engineer" />
+    <meta
+      property="og:description"
+      content="I build LLM systems that ship with evaluations, not vibes. React, Node, Python — and open-source contributions to Apache DataFusion, Airflow and Kolibri."
+    />
+    <meta property="og:image" content="https://naman-potfolio.vercel.app/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Naman Jain — full-stack and GenAI engineer, Apache contributor, open to work."
+    />
+    <meta property="og:locale" content="en_US" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Naman Jain — Full-stack &amp; GenAI Engineer" />
+    <meta
+      name="twitter:description"
+      content="I build LLM systems that ship with evaluations, not vibes. React, Node, Python — and open-source contributions to Apache."
+    />
+    <meta name="twitter:image" content="https://naman-potfolio.vercel.app/og.png" />
+
+    <!--
+      Structured data, so a search engine knows this is a person rather than
+      inferring it. `sameAs` is the load-bearing part: it ties the name on this
+      page to the GitHub and LinkedIn profiles, so the three stop competing
+      with each other for "Naman Jain" and start corroborating.
+    -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Naman Jain",
+        "url": "https://naman-potfolio.vercel.app/",
+        "image": "https://naman-potfolio.vercel.app/og.png",
+        "jobTitle": "Full-stack & GenAI Engineer",
+        "description": "Full-stack and GenAI engineer building LLM systems that ship with evaluations, with open-source contributions to Apache DataFusion, Apache Airflow and Kolibri.",
+        "email": "mailto:namanjainpy@gmail.com",
+        "affiliation": {
+          "@type": "CollegeOrUniversity",
+          "name": "Newton School of Technology, Rishihood University"
+        },
+        "knowsAbout": [
+          "Full-stack development",
+          "Generative AI",
+          "Large language models",
+          "Retrieval-augmented generation",
+          "React",
+          "Node.js",
+          "Python",
+          "PostgreSQL",
+          "Distributed systems"
+        ],
+        "sameAs": [
+          "https://github.com/namanjain24-sudo",
+          "https://www.linkedin.com/in/naman-jain-067601323/",
+          "https://www.npmjs.com/package/easycron-cli",
+          "https://www.kaggle.com/namanjain2108"
+        ]
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>

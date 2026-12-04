@@ -1,0 +1,53 @@
+<!--
+  Source for public/og.png — the card that appears when this site is shared
+  on LinkedIn, WhatsApp, Slack or X. Rendered to PNG because several of those
+  will not display an SVG preview at all.
+
+  Same palette and type as the cards on github.com/namanjain24-sudo, so a link
+  to the portfolio and a link to the profile look like they came from the same
+  person.
+
+  1200x630 is the size every one of those platforms crops to.
+-->
+<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="55%" stop-color="#12181f"/>
+      <stop offset="100%" stop-color="#161b22"/>
+    </linearGradient>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#58a6ff"/>
+      <stop offset="55%" stop-color="#a371f7"/>
+      <stop offset="100%" stop-color="#3fb950"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .s { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Ubuntu, sans-serif; }
+      .m { font-family: ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="980" cy="60" r="330" fill="url(#glow)"/>
+
+  <text class="s" x="90" y="210" font-size="76" font-weight="800" fill="#e6edf3" letter-spacing="-1.5">Naman Jain</text>
+  <rect x="92" y="240" width="130" height="6" rx="3" fill="url(#rule)"/>
+
+  <text class="s" x="90" y="312" font-size="30" font-weight="500" fill="#c9d1d9">Full-stack &amp; GenAI engineer</text>
+  <text class="s" x="90" y="364" font-size="24" fill="#8b949e">I build LLM systems that ship with evaluations, not vibes.</text>
+
+  <rect x="90" y="420" width="250" height="48" rx="24" fill="#1f6feb" fill-opacity="0.12" stroke="#1f6feb" stroke-opacity="0.35"/>
+  <text class="s" x="215" y="451" font-size="20" font-weight="600" fill="#58a6ff" text-anchor="middle">Apache contributor</text>
+
+  <rect x="360" y="420" width="190" height="48" rx="24" fill="#3fb950" fill-opacity="0.10" stroke="#3fb950" stroke-opacity="0.30"/>
+  <text class="s" x="455" y="451" font-size="20" font-weight="600" fill="#3fb950" text-anchor="middle">Open to work</text>
+
+  <rect x="570" y="420" width="300" height="48" rx="24" fill="#a371f7" fill-opacity="0.10" stroke="#a371f7" stroke-opacity="0.30"/>
+  <text class="m" x="720" y="451" font-size="19" font-weight="600" fill="#a371f7" text-anchor="middle">React · Node · Python</text>
+
+  <text class="m" x="90" y="556" font-size="20" fill="#6e7681">naman-potfolio.vercel.app</text>
+</svg>
