@@ -33,7 +33,7 @@ const Projects = () => {
             link: 'https://archforge.vercel.app/',
             github: 'https://github.com/namanjain24-sudo/archforge',
             status: 'live',
-            video: 'https://github.com/namanjain24-sudo/terminal-potfolio/raw/main/public/ArchForge.mP4'
+            video: '/ArchForge.mp4'
         },
         {
             id: '04',
@@ -93,7 +93,7 @@ const Projects = () => {
             link: 'https://talent-iq-nu.vercel.app',
             github: 'https://github.com/namanjain24-sudo/talent-IQ',
             status: 'live',
-            video: 'https://github.com/namanjain24-sudo/terminal-potfolio/raw/main/public/talent-iq.mp4'
+            video: '/talent-iq.mp4'
         },
         {
             id: '10',
@@ -103,7 +103,7 @@ const Projects = () => {
             link: 'https://home-scope360-hpgl.vercel.app/',
             github: 'https://github.com/namanjain24-sudo/HomeScope360',
             status: 'live',
-            video: 'https://github.com/namanjain24-sudo/terminal-potfolio/raw/main/public/homescape360.mp4'
+            video: '/homescape360.mp4'
         },
         {
             id: '11',
@@ -113,7 +113,7 @@ const Projects = () => {
             link: 'https://crypto-vision-ecru.vercel.app/',
             github: 'https://github.com/namanjain24-sudo/CryptoVision',
             status: 'live',
-            video: 'https://github.com/namanjain24-sudo/terminal-potfolio/raw/main/public/CryptoVision.mp4'
+            video: '/CryptoVision.mp4'
         }
     ];
 

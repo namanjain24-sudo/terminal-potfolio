@@ -1,2 +1,5 @@
-public/*.mp4 filter=lfs diff=lfs merge=lfs -text
-public/*.mP4 filter=lfs diff=lfs merge=lfs -text
+# The demo videos were LFS-tracked 2704x1482 60fps screen recordings — 200 MB
+# across four files, the largest 136 MB on its own. They are re-encoded for
+# the web now (1280px, 30fps, no audio track since the player is muted), which
+# took them to 6 MB in total with no visible difference, so they are ordinary
+# files in git and served by Vercel rather than fetched from GitHub raw.
